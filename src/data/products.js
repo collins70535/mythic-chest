@@ -308,7 +308,7 @@ const products = [
     series: "Jujutsu Kaisen",
     grade: "Funko Pop!",
     name: "Nobara Kugisaki",
-    price: "$16.99",
+    price: "$18.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Nobara Kugisaki from Jujutsu Kaisen, in collector window packaging. A shelf-ready pick for Jujutsu Kaisen fans building a collection without spending a fortune.",
@@ -348,7 +348,7 @@ const products = [
     series: "Jujutsu Kaisen",
     grade: "Funko Pop!",
     name: "Satoru Gojo",
-    price: "$16.99",
+    price: "$18.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Satoru Gojo from Jujutsu Kaisen, in collector window packaging. A shelf-ready pick for Jujutsu Kaisen fans building a collection without spending a fortune.",
@@ -368,7 +368,7 @@ const products = [
     series: "Marvel",
     grade: "Funko Pop!",
     name: "Holiday Deadpool",
-    price: "$12.99",
+    price: "$21.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Holiday Deadpool from Marvel, in collector window packaging. A shelf-ready pick for Marvel fans building a collection without spending a fortune.",
@@ -448,7 +448,7 @@ const products = [
     series: "My Hero Academia",
     grade: "Funko Pop!",
     name: "Todoroki (Full Power)",
-    price: "$12.99",
+    price: "$19.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Todoroki (Full Power) from My Hero Academia, in collector window packaging. A shelf-ready pick for My Hero Academia fans building a collection without spending a fortune.",
@@ -488,7 +488,7 @@ const products = [
     series: "One Piece",
     grade: "Funko Pop!",
     name: "Armored Luffy (Exclusive)",
-    price: "$14.99",
+    price: "$19.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Armored Luffy (Exclusive) from One Piece, in collector window packaging. A shelf-ready pick for One Piece fans building a collection without spending a fortune.",
@@ -548,7 +548,7 @@ const products = [
     series: "One Piece",
     grade: "Funko Pop!",
     name: "Chopper (Egghead)",
-    price: "$16.99",
+    price: "$24.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Chopper (Egghead) from One Piece, in collector window packaging. A shelf-ready pick for One Piece fans building a collection without spending a fortune.",
@@ -568,7 +568,7 @@ const products = [
     series: "Naruto",
     grade: "Playing Cards",
     name: "Naruto Playing Cards Deck",
-    price: "$9.99",
+    price: "$14.99",
     stock: "Arriving for Dec 5",
     description:
       "A full playing card deck with Naruto artwork throughout. Play with it, or keep it sealed as a collectible — either way it earns its shelf space.",
@@ -608,7 +608,7 @@ const products = [
     series: "Pokemon",
     grade: "Funko Pop!",
     name: "Lucario",
-    price: "$14.99",
+    price: "$25.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Lucario from Pokemon, in collector window packaging. A shelf-ready pick for Pokemon fans building a collection without spending a fortune. Sold individually.",
@@ -748,7 +748,7 @@ const products = [
     series: "Mobile Suit Gundam ZZ",
     grade: "HG Model Kit",
     name: "Zaku Mariner (HG 1/144)",
-    price: "$20.00",
+    price: "$23.99",
     stock: "Arriving for Dec 5",
     description:
       "The RMS-192M Zaku Mariner from Mobile Suit Gundam ZZ as a 1/144 High Grade snap-fit kit — the amphibious Zaku variant, and an easy build for new Gunpla fans.",

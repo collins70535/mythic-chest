@@ -1,10 +1,10 @@
 {
-  "generatedFrom": "inventory-from-billed-orders-2026-11-21.csv + pricing-lock-sheet-2026-11-21.csv (8 custom prices locked by Brenton 2026-11-22)",
+  "generatedFrom": "inventory-from-billed-orders-2026-11-21.csv + pricing-lock-sheet-2026-11-21.csv (8 custom prices locked by Brenton 2026-11-22); updated 2026-11-29 from Brenton spreadsheet Mythic_Chest_Inventory_Pricing.xlsx (9 retail prices + market notes)",
   "totals": {
     "lines": 45,
     "units": 87,
     "landedCost": 1164.64,
-    "retailPricedLines": 1422.23
+    "retailPricedLines": 1553.22
   },
   "items": [
     {
@@ -252,12 +252,12 @@
       "listed": true,
       "unitCost": 9.5,
       "landedUnitCost": 13.18,
-      "retailPrice": 16.99,
+      "retailPrice": 18.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 22.4,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 30.6,
       "status": "Received Nov 25, 2026",
-      "notes": "Walmart sells at $9.99 — below MSRP"
+      "notes": "Walmart: 18.99, Amazon 19.99 & 21.99"
     },
     {
       "item": "Pop - JJK Sukuna (Kimono)",
@@ -275,7 +275,7 @@
       "priceStatus": "locked_msrp",
       "marginAtRetailPct": 22.4,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart original 19.28, sale for 15.25 Amazon original 14.99, sale for 11.24"
     },
     {
       "item": "Pop - JJK Satoru Gojo",
@@ -288,12 +288,12 @@
       "listed": true,
       "unitCost": 9.5,
       "landedUnitCost": 13.18,
-      "retailPrice": 16.99,
+      "retailPrice": 18.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 22.4,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 30.6,
       "status": "Received Nov 25, 2026",
-      "notes": "Amazon sells at $12.49"
+      "notes": "Walmart original 29.99 on sale for 16.53 Amazon original 14.99 on sale for 11.24"
     },
     {
       "item": "Pop - Marvel Holiday Deadpool",
@@ -306,12 +306,12 @@
       "listed": true,
       "unitCost": 7.25,
       "landedUnitCost": 10.06,
-      "retailPrice": 12.99,
+      "retailPrice": 21.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 22.6,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 54.3,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart n/a Amazon 21.09"
     },
     {
       "item": "Pop - Marvel Holiday She-Hulk (Elf)",
@@ -347,7 +347,7 @@
       "priceStatus": "locked_custom",
       "marginAtRetailPct": 15.7,
       "status": "Received Nov 25, 2026",
-      "notes": "Walmart sells at $19.00"
+      "notes": "Walmart sells at $35.95 Amazon sells at $23.99"
     },
     {
       "item": "Pop Premium - MHA Deku One for All Quirk",
@@ -365,7 +365,7 @@
       "priceStatus": "locked_custom",
       "marginAtRetailPct": 27.9,
       "status": "Received Nov 25, 2026",
-      "notes": "DECISION — MSRP $19.99 leaves only 9.9% after AAA freight. $24.99 = 27.9% margin; larger Pop Premium format supports it."
+      "notes": "Not available on Walmart or Amazon as of 11/28/26"
     },
     {
       "item": "Pop - MHA Todoroki (Full Power)",
@@ -378,12 +378,12 @@
       "listed": true,
       "unitCost": 7.25,
       "landedUnitCost": 10.06,
-      "retailPrice": 12.99,
+      "retailPrice": 19.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 22.6,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 49.7,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart n/a Amazon 19.95"
     },
     {
       "item": "ABYstyle SFC - One Piece Ace",
@@ -401,7 +401,7 @@
       "priceStatus": "locked_msrp",
       "marginAtRetailPct": 16.8,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart 32.96 Amazon 36.48"
     },
     {
       "item": "Pop - One Piece Armored Luffy (Exclusive)",
@@ -414,12 +414,12 @@
       "listed": true,
       "unitCost": 7.79,
       "landedUnitCost": 10.81,
-      "retailPrice": 14.99,
+      "retailPrice": 19.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 27.9,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 45.9,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart n/a Amazon 20.02"
     },
     {
       "item": "Pop - One Piece East Blue Sanji",
@@ -468,12 +468,12 @@
       "listed": true,
       "unitCost": 9.5,
       "landedUnitCost": 13.18,
-      "retailPrice": 16.99,
+      "retailPrice": 24.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 22.4,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 47.3,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart 24.99 Amazon 24.99"
     },
     {
       "item": "ABYstyle - Naruto Playing Cards Deck",
@@ -486,12 +486,12 @@
       "listed": true,
       "unitCost": 5.99,
       "landedUnitCost": 8.31,
-      "retailPrice": 9.99,
+      "retailPrice": 14.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 16.8,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 44.6,
       "status": "Received Nov 25, 2026",
-      "notes": ""
+      "notes": "Walmart n/a Amazon 14.99"
     },
     {
       "item": "HG Kit - Gundam GQuuuuuuX Red Gundam",
@@ -509,7 +509,7 @@
       "priceStatus": "locked_msrp",
       "marginAtRetailPct": 14.0,
       "status": "Received Nov 25, 2026",
-      "notes": "Listed on site 2026-11-25 (Brenton decision)"
+      "notes": "Listed on site 2026-11-25 (Brenton decision) Walmart n/a Amazon 30.00"
     },
     {
       "item": "RG Kit - Gundam Seed Aile Strike",
@@ -540,12 +540,12 @@
       "listed": true,
       "unitCost": 12.0,
       "landedUnitCost": 16.65,
-      "retailPrice": 20.0,
+      "retailPrice": 23.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 16.8,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 30.6,
       "status": "Received Nov 25, 2026",
-      "notes": "Listed on site 2026-11-25 (Brenton decision)"
+      "notes": "Listed on site 2026-11-25 (Brenton decision) Walmart n/a Amazon 23.95"
     },
     {
       "item": "Pop - Pokemon Pikachu (Waving)",
@@ -576,12 +576,12 @@
       "listed": true,
       "unitCost": 9.9167,
       "landedUnitCost": 9.9167,
-      "retailPrice": 14.99,
+      "retailPrice": 25.99,
       "proposedPrice": null,
-      "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 33.8,
+      "priceStatus": "locked_custom",
+      "marginAtRetailPct": 61.8,
       "status": "Awaiting payment — freight TBD",
-      "notes": "Ordered as case of 6 @ $59.50"
+      "notes": "Ordered as case of 6 @ $59.50 Walmart n/a Amazon 26.95"
     },
     {
       "item": "Pop - Demon Slayer Muichiro Tokito w/ Chase",
@@ -599,7 +599,7 @@
       "priceStatus": "locked_custom",
       "marginAtRetailPct": 30.2,
       "status": "Awaiting payment — freight TBD",
-      "notes": "Guaranteed Chase — specialty shops price $39.95–$45; MSRP shown is base Pop price"
+      "notes": "Guaranteed Chase — specialty shops price $39.95–$45; MSRP shown is base Pop price Amazon 59.99"
     },
     {
       "item": "DC Multiverse - Hal Jordan Armor Suit",
