@@ -13,6 +13,7 @@ import CollectionPage from "./pages/CollectionPage"
 import CustomApparelPage from "./pages/CustomApparelPage"
 import GarmentDesignerPage from "./pages/GarmentDesignerPage"
 import HomePage from "./pages/HomePage"
+import MetaCheckoutPage from "./pages/MetaCheckoutPage"
 import ProductPage from "./pages/ProductPage"
 import HallOfFamePage from "./pages/HallOfFamePage"
 import HallOfFamePayPage from "./pages/HallOfFamePayPage"
@@ -54,6 +55,10 @@ function AppContent() {
             <Route
               path="/checkout/success"
               element={COMING_SOON ? <Navigate to="/" replace /> : <CheckoutSuccessPage />}
+            />
+            <Route
+              path="/shop-checkout"
+              element={COMING_SOON ? <Navigate to="/" replace /> : <MetaCheckoutPage />}
             />
             <Route path="/collections/:categoryId" element={<CollectionPage />} />
             <Route path="/custom-apparel" element={<CustomApparelPage />} />

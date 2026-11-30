@@ -43,23 +43,26 @@ test("getValidatedItems rejects unknown catalog ids", () => {
 })
 
 test("getValidatedItems rejects out-of-range quantities", () => {
-  assert.throws(() => getValidatedItems([{ id: 1, quantity: 0 }]), /invalid item/)
-  assert.throws(() => getValidatedItems([{ id: 1, quantity: 11 }]), /invalid item/)
+  assert.throws(() => getValidatedItems([{ id: 4, quantity: 0 }]), /invalid item/)
+  assert.throws(() => getValidatedItems([{ id: 4, quantity: 11 }]), /invalid item/)
 })
 
 test("getValidatedItems rejects empty or oversized carts", () => {
   assert.throws(() => getValidatedItems([]), /empty/)
   assert.throws(
-    () => getValidatedItems(Array.from({ length: 21 }, () => ({ id: 1, quantity: 1 }))),
+    () => getValidatedItems(Array.from({ length: 21 }, () => ({ id: 4, quantity: 1 }))),
     /too many/,
   )
 })
 
-test("buildStripeParams uses the server-side catalog price, not client input", () => {
-  const items = getValidatedItems([{ id: 1, quantity: 2, unitAmount: 1, price: 1 }])
+test("buildStripeParams uses the server-side Stripe catalog price, not client input", () => {
+  const items = getValidatedItems([{ id: 4, quantity: 2, unitAmount: 1, price: 1 }])
   const params = buildStripeParams(items, "https://www.mythicchest.com", "false")
 
-  assert.equal(params.get("line_items[0][price_data][unit_amount]"), "8999")
+  // Product id 4 is the Cyborg enamel pin; its Stripe catalog price id
+  // comes from the server-side catalog regardless of client-sent amounts.
+  assert.equal(params.get("line_items[0][price]"), "price_1UfuIG15tKF3x40S30h9DqVf")
+  assert.equal(params.get("line_items[0][price_data][unit_amount]"), null)
   assert.equal(params.get("line_items[0][quantity]"), "2")
   assert.equal(params.get("payment_method_types[0]"), "card")
   assert.equal(params.get("shipping_options[0][shipping_rate_data][fixed_amount][amount]"), "1200")
