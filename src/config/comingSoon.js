@@ -1,6 +1,14 @@
 // Flip to false when Mythic Chest is ready to take live Stripe orders.
 export const COMING_SOON = true
 
+// Facebook / Instagram shop bridge (/shop-checkout). Independent of
+// COMING_SOON: when true, the bridge page is reachable and hands buyers
+// straight to Stripe, while the website itself can stay in Coming Soon
+// mode (no cart drawer, /checkout closed, banner up). Flip together with
+// the checkout endpoint's COMING_SOON flag — the bridge cannot complete a
+// checkout while the endpoint still returns 503.
+export const SHOP_CHECKOUT_ENABLED = false
+
 // Hall of Fame 2026 shirt ordering is closed. The memorial page stays public.
 export const HALL_OF_FAME_CHECKOUT_ENABLED = false
 

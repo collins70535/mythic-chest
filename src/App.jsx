@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-route
 
 import CartDrawer from "./components/CartDrawer"
 import Navbar from "./components/Navbar"
-import { COMING_SOON } from "./config/comingSoon"
+import { COMING_SOON, SHOP_CHECKOUT_ENABLED } from "./config/comingSoon"
 import { CartProvider } from "./context/CartContext"
 
 import AboutPage from "./pages/AboutPage"
@@ -54,11 +54,11 @@ function AppContent() {
             />
             <Route
               path="/checkout/success"
-              element={COMING_SOON ? <Navigate to="/" replace /> : <CheckoutSuccessPage />}
+              element={COMING_SOON && !SHOP_CHECKOUT_ENABLED ? <Navigate to="/" replace /> : <CheckoutSuccessPage />}
             />
             <Route
               path="/shop-checkout"
-              element={COMING_SOON ? <Navigate to="/" replace /> : <MetaCheckoutPage />}
+              element={SHOP_CHECKOUT_ENABLED ? <MetaCheckoutPage /> : <Navigate to="/" replace />}
             />
             <Route path="/collections/:categoryId" element={<CollectionPage />} />
             <Route path="/custom-apparel" element={<CustomApparelPage />} />
