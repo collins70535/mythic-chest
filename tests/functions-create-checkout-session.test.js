@@ -23,21 +23,49 @@ function postRequest(body) {
   })
 }
 
-test("returns 503 coming-soon for POST while checkout is disabled", async () => {
+// The endpoint COMING_SOON flag was flipped off 2026-11-30 (split flip:
+// endpoint + shop bridge live, website still Coming Soon). These tests pin
+// the enabled behavior.
+test("rejects an invalid cart with 400 without contacting Stripe", async () => {
+  const originalFetch = globalThis.fetch
+  let called = false
+  globalThis.fetch = async () => {
+    called = true
+    throw new Error("Stripe should not be called")
+  }
+
   const response = await onRequest({ request: postRequest({ items: [] }), env: ENV })
 
-  assert.equal(response.status, 503)
-  const body = await response.json()
-  assert.match(body.error, /coming soon/i)
+  globalThis.fetch = originalFetch
+  assert.equal(response.status, 400)
+  assert.equal(called, false)
 })
 
-test("returns 503 coming-soon for GET while checkout is disabled", async () => {
+test("returns 405 for GET now that checkout is enabled", async () => {
   const response = await onRequest({
     request: new Request("https://example.com/api/create-checkout-session"),
     env: ENV,
   })
 
-  assert.equal(response.status, 503)
+  assert.equal(response.status, 405)
+})
+
+test("creates a Stripe session for a valid cart and returns its url", async () => {
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = async () => ({
+    ok: true,
+    json: async () => ({ id: "cs_test_123", url: "https://checkout.stripe.com/pay/cs_test_123" }),
+  })
+
+  const response = await onRequest({
+    request: postRequest({ items: [{ id: 4, quantity: 1 }] }),
+    env: ENV,
+  })
+
+  globalThis.fetch = originalFetch
+  assert.equal(response.status, 200)
+  const body = await response.json()
+  assert.equal(body.url, "https://checkout.stripe.com/pay/cs_test_123")
 })
 
 test("getValidatedItems rejects unknown catalog ids", () => {

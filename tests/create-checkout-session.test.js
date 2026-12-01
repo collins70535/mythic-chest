@@ -22,20 +22,18 @@ function createResponse() {
   }
 }
 
-// NOTE: checkout is currently disabled via COMING_SOON, so these tests pin
-// the disabled behavior. The live checkout logic is covered by
-// tests/functions-create-checkout-session.test.js (re-enable those paths here
-// if COMING_SOON is ever flipped off).
-test("returns 503 coming-soon for GET while checkout is disabled", async () => {
+// NOTE: the endpoint COMING_SOON flag was flipped off 2026-11-30 (split
+// flip: endpoint + shop bridge live, website still Coming Soon). These
+// tests pin the enabled behavior of the Vercel rollback handler.
+test("returns 405 for GET now that checkout is enabled", async () => {
   const response = createResponse()
 
   await handler({ method: "GET", headers: {} }, response)
 
-  assert.equal(response.statusCode, 503)
-  assert.match(response.body.error, /coming soon/i)
+  assert.equal(response.statusCode, 405)
 })
 
-test("returns 503 coming-soon without contacting Stripe", async () => {
+test("rejects an invalid cart with 400 without contacting Stripe", async () => {
   process.env.STRIPE_SECRET_KEY = "sk_test_placeholder"
   const originalFetch = globalThis.fetch
   let called = false
@@ -51,11 +49,11 @@ test("returns 503 coming-soon without contacting Stripe", async () => {
   )
 
   globalThis.fetch = originalFetch
-  assert.equal(response.statusCode, 503)
+  assert.equal(response.statusCode, 400)
   assert.equal(called, false)
 })
 
-test("does not create a Checkout session while coming-soon is enabled", async () => {
+test("creates a Checkout session for a valid cart and returns its url", async () => {
   process.env.STRIPE_SECRET_KEY = "sk_test_placeholder"
   process.env.PUBLIC_SITE_URL = "https://www.mythicchest.com/"
   process.env.STRIPE_AUTOMATIC_TAX = "false"
@@ -63,7 +61,10 @@ test("does not create a Checkout session while coming-soon is enabled", async ()
   let called = false
   globalThis.fetch = async () => {
     called = true
-    throw new Error("Stripe should not be called")
+    return {
+      ok: true,
+      json: async () => ({ id: "cs_test_123", url: "https://checkout.stripe.com/pay/cs_test_123" }),
+    }
   }
   const response = createResponse()
 
@@ -71,12 +72,13 @@ test("does not create a Checkout session while coming-soon is enabled", async ()
     {
       method: "POST",
       headers: { host: "example.com" },
-      body: { items: [{ id: 1, quantity: 2, price: 1 }] },
+      body: { items: [{ id: 4, quantity: 1 }] },
     },
     response,
   )
 
   globalThis.fetch = originalFetch
-  assert.equal(response.statusCode, 503)
-  assert.equal(called, false)
+  assert.equal(response.statusCode, 200)
+  assert.equal(response.body.url, "https://checkout.stripe.com/pay/cs_test_123")
+  assert.equal(called, true)
 })
