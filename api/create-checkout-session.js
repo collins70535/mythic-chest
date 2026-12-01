@@ -16,7 +16,7 @@
 // creation fails. The storefront availability display uses the separate
 // public variable VITE_OMS_PUBLIC_URL.
 
-const COMING_SOON = true
+const COMING_SOON = false
 
 const CATALOG = new Map([
   [4, { name: "Cyborg (Enamel Pin)", priceId: "price_1UfuIG15tKF3x40S30h9DqVf", sku: "MC-ACC-0001" }],

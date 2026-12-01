@@ -7,7 +7,7 @@ export const COMING_SOON = true
 // mode (no cart drawer, /checkout closed, banner up). Flip together with
 // the checkout endpoint's COMING_SOON flag — the bridge cannot complete a
 // checkout while the endpoint still returns 503.
-export const SHOP_CHECKOUT_ENABLED = false
+export const SHOP_CHECKOUT_ENABLED = true
 
 // Hall of Fame 2026 shirt ordering is closed. The memorial page stays public.
 export const HALL_OF_FAME_CHECKOUT_ENABLED = false
