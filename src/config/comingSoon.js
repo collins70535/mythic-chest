@@ -7,6 +7,8 @@ export const COMING_SOON = true
 // mode (no cart drawer, /checkout closed, banner up). Flip together with
 // the checkout endpoint's COMING_SOON flag — the bridge cannot complete a
 // checkout while the endpoint still returns 503.
+// Enabled 2026-11-30 for the Facebook shop checkout-URL test; the shop
+// itself stays unpublished and the website stays in Coming Soon mode.
 export const SHOP_CHECKOUT_ENABLED = true
 
 // Hall of Fame 2026 shirt ordering is closed. The memorial page stays public.
