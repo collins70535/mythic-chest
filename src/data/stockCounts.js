@@ -151,10 +151,6 @@ export default {
     "available": 0,
     "total": 6
   },
-  "pop-pokemon-pikachu-waving": {
-    "available": 0,
-    "total": 6
-  },
   "pop-premium-mha-deku": {
     "available": 2,
     "total": 2
