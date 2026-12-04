@@ -140,6 +140,7 @@ export default function AdminPage() {
   const [data, setData] = useState(null)
   const [original, setOriginal] = useState(null)
   const [error, setError] = useState("")
+  const [sessionError, setSessionError] = useState(false)
   const [query, setQuery] = useState("")
   const [vendor, setVendor] = useState("all")
   const [stockStatus, setStockStatus] = useState("all")
@@ -168,7 +169,21 @@ export default function AdminPage() {
         }
       })
       .catch((err) => {
-        if (!cancelled) setError(`Could not load inventory data (${err.message}).`)
+        if (cancelled) return
+        // A TypeError here means the request never completed: the inventory
+        // file sits behind the Cloudflare Access sign-in, and when this page
+        // was reached by clicking through the public site (no Access session
+        // cookie yet), the browser blocks the sign-in redirect mid-fetch and
+        // reports "Failed to fetch". A full navigation to /admin runs the
+        // sign-in first, so offer exactly that instead of the raw error.
+        if (err instanceof TypeError) {
+          setSessionError(true)
+          setError(
+            "Your secure sign-in session isn't active in this tab, so the inventory data couldn't load.",
+          )
+        } else {
+          setError(`Could not load inventory data (${err.message}).`)
+        }
       })
     return () => {
       cancelled = true
@@ -459,7 +474,26 @@ export default function AdminPage() {
           published, never costs.
         </p>
 
-        {error && (
+        {error && sessionError && (
+          <div className="rounded-xl border border-amber-300/40 bg-amber-400/10 p-5 text-amber-100">
+            <p className="font-semibold">{error}</p>
+            <p className="mt-2 text-sm leading-6 text-amber-200/90">
+              The inventory data is owners-only and loads after the email-PIN
+              sign-in. If you arrived here by clicking through the website,
+              that sign-in never ran. Use the button below — it reloads this
+              page through the sign-in, and the data will load right after.
+            </p>
+            <button
+              type="button"
+              onClick={() => window.location.assign("/admin")}
+              className="mt-4 rounded-xl bg-amber-400 px-5 py-2.5 font-semibold text-zinc-900 transition hover:bg-amber-300"
+            >
+              Sign in to load inventory
+            </button>
+          </div>
+        )}
+
+        {error && !sessionError && (
           <div className="rounded-xl border border-red-500/40 bg-red-500/10 p-5 text-red-200">
             {error}
           </div>
