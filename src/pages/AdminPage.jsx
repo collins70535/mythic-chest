@@ -678,13 +678,13 @@ export default function AdminPage() {
                           {draftField("vendor", { "aria-label": "Vendor" })}
                           <div className="mt-2">{draftField("order", { "aria-label": "Order" })}</div>
                         </td>
-                        <td className="w-20 px-4 py-3">{draftField("qty", { type: "number", min: "0", step: "1", "aria-label": "Quantity available" })}</td>
-                        <td className="w-20 px-4 py-3">{draftField("totalQty", { type: "number", min: "0", step: "1", "aria-label": "Total received or ordered" })}</td>
-                        <td className="w-24 px-4 py-3">{draftField("unitCost", { type: "number", min: "0", step: "0.01", "aria-label": "Unit cost" })}</td>
-                        <td className="w-24 px-4 py-3">{draftField("landedUnitCost", { type: "number", min: "0", step: "0.01", "aria-label": "Landed unit cost" })}</td>
+                        <td className="w-24 px-4 py-3">{draftField("qty", { type: "text", inputMode: "numeric", pattern: "[0-9]*", "aria-label": "Quantity available" })}</td>
+                        <td className="w-24 px-4 py-3">{draftField("totalQty", { type: "text", inputMode: "numeric", pattern: "[0-9]*", "aria-label": "Total received or ordered" })}</td>
+                        <td className="w-24 px-4 py-3">{draftField("unitCost", { type: "text", inputMode: "decimal", "aria-label": "Unit cost" })}</td>
+                        <td className="w-24 px-4 py-3">{draftField("landedUnitCost", { type: "text", inputMode: "decimal", "aria-label": "Landed unit cost" })}</td>
                         <td className="min-w-32 px-4 py-3">
-                          {draftField("retailPrice", { type: "number", min: "0", step: "0.01", placeholder: "Retail — blank = unpriced", "aria-label": "Retail price" })}
-                          <div className="mt-2">{draftField("proposedPrice", { type: "number", min: "0", step: "0.01", placeholder: "Proposed", "aria-label": "Proposed price" })}</div>
+                          {draftField("retailPrice", { type: "text", inputMode: "decimal", placeholder: "Retail — blank = unpriced", "aria-label": "Retail price" })}
+                          <div className="mt-2">{draftField("proposedPrice", { type: "text", inputMode: "decimal", placeholder: "Proposed", "aria-label": "Proposed price" })}</div>
                           <select
                             value={draft.priceStatus}
                             onChange={(e) => setDraft({ ...draft, priceStatus: e.target.value })}
