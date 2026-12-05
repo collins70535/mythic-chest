@@ -69,7 +69,7 @@ export default {
   },
   "pop-demon-slayer-muichiro-chase": {
     "available": 0,
-    "total": 1
+    "total": 3
   },
   "pop-jjk-gojo": {
     "available": 2,
@@ -100,7 +100,7 @@ export default {
     "total": 2
   },
   "pop-one-piece-armored-luffy": {
-    "available": 1,
+    "available": 0,
     "total": 1
   },
   "pop-one-piece-chopper-egghead": {
