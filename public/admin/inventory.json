@@ -1,7 +1,7 @@
 {
   "generatedFrom": "inventory-from-billed-orders-2026-11-21.csv + pricing-lock-sheet-2026-11-21.csv (8 custom prices locked by Brenton 2026-11-22); updated 2026-11-29 from Brenton spreadsheet Mythic_Chest_Inventory_Pricing.xlsx (9 retail prices + market notes)",
   "totals": {
-    "lines": 45,
+    "lines": 46,
     "units": 109,
     "landedCost": 1077.16,
     "retailPricedLines": 2091.2
@@ -811,6 +811,24 @@
       "unitCost": null,
       "landedUnitCost": null,
       "retailPrice": 5.0,
+      "proposedPrice": null,
+      "priceStatus": null,
+      "marginAtRetailPct": null,
+      "status": "Received",
+      "notes": null
+    },
+    {
+      "item": "Christmas Ornament (LAS)",
+      "category": "Ornament",
+      "vendor": null,
+      "order": null,
+      "qty": 0,
+      "totalQty": 0,
+      "slug": "christmas-ornament-las-set",
+      "listed": false,
+      "unitCost": null,
+      "landedUnitCost": null,
+      "retailPrice": 15.0,
       "proposedPrice": null,
       "priceStatus": null,
       "marginAtRetailPct": null,
