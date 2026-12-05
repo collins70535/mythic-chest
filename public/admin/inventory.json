@@ -1,10 +1,10 @@
 {
   "generatedFrom": "inventory-from-billed-orders-2026-11-21.csv + pricing-lock-sheet-2026-11-21.csv (8 custom prices locked by Brenton 2026-11-22); updated 2026-11-29 from Brenton spreadsheet Mythic_Chest_Inventory_Pricing.xlsx (9 retail prices + market notes)",
   "totals": {
-    "lines": 42,
-    "units": 84,
+    "lines": 43,
+    "units": 87,
     "landedCost": 1077.16,
-    "retailPricedLines": 1921.2
+    "retailPricedLines": 1981.2
   },
   "items": [
     {
@@ -762,6 +762,24 @@
       "marginAtRetailPct": 29.4,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
+    },
+    {
+      "item": "Christmas Ornament (DB) Set",
+      "category": "Ornament",
+      "vendor": null,
+      "order": null,
+      "qty": 3,
+      "totalQty": 3,
+      "slug": "christmas-ornament-db-set",
+      "listed": false,
+      "unitCost": null,
+      "landedUnitCost": null,
+      "retailPrice": 20.0,
+      "proposedPrice": null,
+      "priceStatus": null,
+      "marginAtRetailPct": null,
+      "status": "Received",
+      "notes": null
     }
   ]
 }
