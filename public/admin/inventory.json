@@ -4,7 +4,7 @@
     "lines": 42,
     "units": 84,
     "landedCost": 1077.16,
-    "retailPricedLines": 1891.2
+    "retailPricedLines": 1921.2
   },
   "items": [
     {
@@ -720,10 +720,10 @@
       "listed": false,
       "unitCost": 21.17,
       "landedUnitCost": 21.17,
-      "retailPrice": 24.99,
+      "retailPrice": 29.99,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 15.3,
+      "marginAtRetailPct": 29.4,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     },
@@ -738,10 +738,10 @@
       "listed": false,
       "unitCost": 21.17,
       "landedUnitCost": 21.17,
-      "retailPrice": 24.99,
+      "retailPrice": 29.99,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 15.3,
+      "marginAtRetailPct": 29.4,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     },
@@ -756,10 +756,10 @@
       "listed": false,
       "unitCost": 21.17,
       "landedUnitCost": 21.17,
-      "retailPrice": 24.99,
+      "retailPrice": 29.99,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 15.3,
+      "marginAtRetailPct": 29.4,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     }
