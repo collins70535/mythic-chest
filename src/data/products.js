@@ -25,7 +25,6 @@ import PopOnePieceEastBlueSanjiImage from "../assets/products/pop-one-piece-east
 import PopOnePieceEastBlueZoroImage from "../assets/products/pop-one-piece-east-blue-zoro.webp"
 import PopOnePieceChopperEggheadImage from "../assets/products/pop-one-piece-chopper-egghead.jpg"
 import AbystyleNarutoPlayingCardsImage from "../assets/products/abystyle-naruto-playing-cards.jpg"
-import PopPokemonPikachuWavingImage from "../assets/products/pop-pokemon-pikachu-waving.webp"
 import PopPokemonLucarioImage from "../assets/products/pop-pokemon-lucario.png"
 import PopDemonSlayerMuichiroChaseImage from "../assets/products/pop-demon-slayer-muichiro-chase.jpg"
 import DcMultiverseHalJordanArmorImage from "../assets/products/dc-multiverse-hal-jordan-armor.jpg"
@@ -580,25 +579,6 @@ const products = [
     image: AbystyleNarutoPlayingCardsImage,
   },
 
-  {
-    id: 31,
-    slug: "pop-pokemon-pikachu-waving",
-    categoryId: "funko-pops",
-    category: "Funko Pop!",
-    series: "Pokemon",
-    grade: "Funko Pop!",
-    name: "Pikachu (Waving)",
-    price: "$14.99",
-    stock: "Arriving for Dec 5",
-    description:
-      "Funko Pop! vinyl figure of Pikachu (Waving) from Pokemon, in collector window packaging. A shelf-ready pick for Pokemon fans building a collection without spending a fortune. Sold individually.",
-    features: [
-      "Officially licensed Funko Pop! vinyl figure",
-      "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
-    ],
-    image: PopPokemonPikachuWavingImage,
-  },
 
   {
     id: 32,
