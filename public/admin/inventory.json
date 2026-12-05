@@ -4,7 +4,7 @@
     "lines": 47,
     "units": 112,
     "landedCost": 1077.16,
-    "retailPricedLines": 2226.2
+    "retailPricedLines": 2136.29
   },
   "items": [
     {
@@ -630,10 +630,10 @@
       "listed": true,
       "unitCost": 5.2778,
       "landedUnitCost": 5.2778,
-      "retailPrice": 15.99,
+      "retailPrice": 6.0,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 67.0,
+      "marginAtRetailPct": 12.0,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Ordered as 9pc display @ $47.50; sell as singles"
     },

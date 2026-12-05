@@ -57,7 +57,7 @@ const CATALOG = new Map([
   [33, { name: "Muichiro Tokito — Chase Variant", priceId: "price_1UjBBe15tKF3x40SM7XhCNBE", sku: "MC-FIG-0021" }],
   [34, { name: "Hal Jordan (Armor Suit)", priceId: "price_1UjBBg15tKF3x40SCxD0ezQ5", sku: "MC-FIG-0022" }],
   [35, { name: "Sabo", priceId: "price_1UjBBj15tKF3x40SllFenFtX", sku: "MC-FIG-0023" }],
-  [36, { name: "Transformers Galaxy Version 05 — Single Blind Box", priceId: "price_1UjBBl15tKF3x40SAhRHrsvC", sku: "MC-MK-0001" }],
+  [36, { name: "Transformers Galaxy Version 05 — Single Blind Box", priceId: "price_1UjNUF15tKF3x40SjgoDI1DR", sku: "MC-MK-0001" }],
   [37, { name: "Prince Zuko (7 in)", priceId: "price_1UjBBn15tKF3x40SBbPt4Dsd", sku: "MC-FIG-0024" }],
   [38, { name: "Gyomei (5 in)", priceId: "price_1UjBBp15tKF3x40S8AIqQIZK", sku: "MC-FIG-0025" }],
   [39, { name: "Naruto", priceId: "price_1UfuJd15tKF3x40ShXu7NuzF", sku: "MC-FIG-0026" }],

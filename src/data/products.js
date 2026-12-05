@@ -688,7 +688,7 @@ const products = [
     series: "Transformers",
     grade: "Blokees Blind Box",
     name: "Transformers Galaxy Version 05 — Single Blind Box",
-    price: "$15.99",
+    price: "$6.00",
     stock: "Arriving for Dec 5",
     description:
       "One sealed Blokees Transformers Galaxy Version 05 blind box with a buildable mini figure inside — which character you get is a surprise until you open it. Sold individually.",
