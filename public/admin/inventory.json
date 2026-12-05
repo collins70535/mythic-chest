@@ -1,10 +1,10 @@
 {
   "generatedFrom": "inventory-from-billed-orders-2026-11-21.csv + pricing-lock-sheet-2026-11-21.csv (8 custom prices locked by Brenton 2026-11-22); updated 2026-11-29 from Brenton spreadsheet Mythic_Chest_Inventory_Pricing.xlsx (9 retail prices + market notes)",
   "totals": {
-    "lines": 40,
-    "units": 79,
-    "landedCost": 1077.14,
-    "retailPricedLines": 1549.26
+    "lines": 42,
+    "units": 84,
+    "landedCost": 1077.16,
+    "retailPricedLines": 1699.2
   },
   "items": [
     {
@@ -602,24 +602,6 @@
       "notes": "BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     },
     {
-      "item": "DC Multiverse 7in Assortment #17980 (CASE)",
-      "category": "Figure",
-      "vendor": "BBCW",
-      "order": "#85141",
-      "qty": 1,
-      "totalQty": 1,
-      "slug": "dc-multiverse-assortment-17980-case",
-      "listed": false,
-      "unitCost": 127.0,
-      "landedUnitCost": 127.0,
-      "retailPrice": null,
-      "proposedPrice": null,
-      "priceStatus": "hold",
-      "marginAtRetailPct": null,
-      "status": "Awaiting payment \u2014 freight TBD",
-      "notes": "Assortment case \u2014 break out and count on receipt; retail TBD per contents"
-    },
-    {
       "item": "Anime Heroes - One Piece Sabo",
       "category": "Figure",
       "vendor": "BBCW",
@@ -726,6 +708,60 @@
       "marginAtRetailPct": 26.4,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "DECISION \u2014 MSRP $14.99 leaves 16.6% before BBCW freight. $16.99 = 26.4% before freight."
+    },
+    {
+      "item": "DC Multiverse - Deathstroke",
+      "category": "Figure",
+      "vendor": "BBCW",
+      "order": "#85141",
+      "qty": 3,
+      "totalQty": 3,
+      "slug": "dc-multiverse-deathstroke",
+      "listed": false,
+      "unitCost": 21.17,
+      "landedUnitCost": 21.17,
+      "retailPrice": 24.99,
+      "proposedPrice": null,
+      "priceStatus": "locked_msrp",
+      "marginAtRetailPct": 15.3,
+      "status": "Awaiting payment \u2014 freight TBD",
+      "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
+    },
+    {
+      "item": "DC Multiverse - Plastic Man",
+      "category": "Figure",
+      "vendor": "BBCW",
+      "order": "#85141",
+      "qty": 2,
+      "totalQty": 2,
+      "slug": "dc-multiverse-plastic-man",
+      "listed": false,
+      "unitCost": 21.17,
+      "landedUnitCost": 21.17,
+      "retailPrice": 24.99,
+      "proposedPrice": null,
+      "priceStatus": "locked_msrp",
+      "marginAtRetailPct": 15.3,
+      "status": "Awaiting payment \u2014 freight TBD",
+      "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
+    },
+    {
+      "item": "DC Multiverse - Sinestro",
+      "category": "Figure",
+      "vendor": "BBCW",
+      "order": "#85141",
+      "qty": 1,
+      "totalQty": 1,
+      "slug": "dc-multiverse-sinestro",
+      "listed": false,
+      "unitCost": 21.17,
+      "landedUnitCost": 21.17,
+      "retailPrice": 24.99,
+      "proposedPrice": null,
+      "priceStatus": "locked_msrp",
+      "marginAtRetailPct": 15.3,
+      "status": "Awaiting payment \u2014 freight TBD",
+      "notes": "Breakout of assortment case #17980 (case of 6 @ $127 = $21.17 ea), counted at the Dec 4 box check. BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     }
   ]
 }
