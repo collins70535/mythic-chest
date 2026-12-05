@@ -2,9 +2,9 @@
   "generatedFrom": "inventory-from-billed-orders-2026-11-21.csv + pricing-lock-sheet-2026-11-21.csv (8 custom prices locked by Brenton 2026-11-22); updated 2026-11-29 from Brenton spreadsheet Mythic_Chest_Inventory_Pricing.xlsx (9 retail prices + market notes)",
   "totals": {
     "lines": 40,
-    "units": 77,
-    "landedCost": 1017.14,
-    "retailPricedLines": 1463.28
+    "units": 79,
+    "landedCost": 1077.14,
+    "retailPricedLines": 1549.26
   },
   "items": [
     {
@@ -570,8 +570,8 @@
       "category": "Funko Pop",
       "vendor": "BBCW",
       "order": "#85141",
-      "qty": 1,
-      "totalQty": 1,
+      "qty": 3,
+      "totalQty": 3,
       "slug": "pop-demon-slayer-muichiro-chase",
       "listed": true,
       "unitCost": 30.0,
