@@ -46,7 +46,6 @@ const CATALOG = new Map([
   [28, { name: "East Blue Zoro", priceId: "price_1UfuJ815tKF3x40S0NJUpYKm", sku: "MC-FIG-0017" }],
   [29, { name: "Chopper (Egghead)", priceId: "price_1UheYQ15tKF3x40SQunznPJn", sku: "MC-FIG-0018" }],
   [30, { name: "Naruto Playing Cards Deck", priceId: "price_1UheYT15tKF3x40SWFRebdj3", sku: "MC-ACC-0009" }],
-  [31, { name: "Pikachu (Waving)", priceId: "price_1UfuJL15tKF3x40SoxeWCARy", sku: "MC-FIG-0019" }],
   [32, { name: "Lucario", priceId: "price_1UheYV15tKF3x40SzZOtz7XM", sku: "MC-FIG-0020" }],
   [33, { name: "Muichiro Tokito — Chase Variant", priceId: "price_1UfuJQ15tKF3x40S2zs2gZfC", sku: "MC-FIG-0021" }],
   [34, { name: "Hal Jordan (Armor Suit)", priceId: "price_1UfuJS15tKF3x40SmnHlJ8zH", sku: "MC-FIG-0022" }],

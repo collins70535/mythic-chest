@@ -2,7 +2,7 @@ import actionBasesImage from "../assets/categories/action-bases.png"
 import blokkeesChampionImage from "../assets/categories/blokkees-champion-kits.png"
 import comicsImage from "../assets/categories/comics.jpg"
 import gundamModelsImage from "../assets/categories/gundam-models.png"
-import funkoPopImage from "../assets/products/pop-pokemon-pikachu-waving.webp"
+import funkoPopImage from "../assets/products/pop-demon-slayer-muichiro-chase.jpg"
 
 const categories = [
   {

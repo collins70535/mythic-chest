@@ -5,7 +5,6 @@ import products from "../data/products"
 // The five newest arrivals, in the order they headline the drop.
 const newestSlugs = [
   "pop-demon-slayer-muichiro-chase",
-  "pop-pokemon-pikachu-waving",
   "pop-jjk-gojo",
   "anime-heroes-all-might",
   "pop-premium-mha-deku",
