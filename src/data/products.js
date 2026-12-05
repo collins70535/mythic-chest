@@ -628,7 +628,7 @@ const products = [
     series: "Demon Slayer",
     grade: "Funko Pop! Chase",
     name: "Muichiro Tokito — Chase Variant",
-    price: "$42.99",
+    price: "$59.99",
     stock: "Arriving for Dec 5",
     description:
       "Funko Pop! vinyl figure of Muichiro Tokito from Demon Slayer, in collector window packaging. A shelf-ready pick for Demon Slayer fans building a collection without spending a fortune. This is the guaranteed Chase variant, with the battle-damage deco that makes the Chase the one collectors hunt for.",
@@ -648,7 +648,7 @@ const products = [
     series: "DC Multiverse",
     grade: "DC Multiverse 7in Figure",
     name: "Hal Jordan (Armor Suit)",
-    price: "$24.99",
+    price: "$32.99",
     stock: "Arriving for Dec 5",
     description:
       "Hal Jordan from DC Multiverse as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
@@ -668,7 +668,7 @@ const products = [
     series: "One Piece",
     grade: "Anime Heroes Figure",
     name: "Sabo",
-    price: "$23.99",
+    price: "$36.99",
     stock: "Arriving for Dec 5",
     description:
       "Sabo from One Piece as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
@@ -688,7 +688,7 @@ const products = [
     series: "Transformers",
     grade: "Blokees Blind Box",
     name: "Transformers Galaxy Version 05 — Single Blind Box",
-    price: "$8.99",
+    price: "$15.99",
     stock: "Arriving for Dec 5",
     description:
       "One sealed Blokees Transformers Galaxy Version 05 blind box with a buildable mini figure inside — which character you get is a surprise until you open it. Sold individually.",
@@ -768,7 +768,7 @@ const products = [
     series: "Avatar: The Last Airbender",
     grade: "McFarlane Figure",
     name: "Prince Zuko (7 in)",
-    price: "$19.99",
+    price: "$21.99",
     stock: "Arriving for Dec 5",
     description:
       "Prince Zuko from Avatar: The Last Airbender as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
@@ -788,7 +788,7 @@ const products = [
     series: "Demon Slayer",
     grade: "McFarlane Figure",
     name: "Gyomei (5 in)",
-    price: "$12.99",
+    price: "$29.99",
     stock: "Arriving for Dec 5",
     description:
       "Gyomei from Demon Slayer as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",

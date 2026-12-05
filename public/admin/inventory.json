@@ -4,7 +4,7 @@
     "lines": 42,
     "units": 84,
     "landedCost": 1077.16,
-    "retailPricedLines": 1699.2
+    "retailPricedLines": 1891.2
   },
   "items": [
     {
@@ -576,10 +576,10 @@
       "listed": true,
       "unitCost": 30.0,
       "landedUnitCost": 30.0,
-      "retailPrice": 42.99,
+      "retailPrice": 59.99,
       "proposedPrice": null,
       "priceStatus": "locked_custom",
-      "marginAtRetailPct": 30.2,
+      "marginAtRetailPct": 50.0,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Guaranteed Chase \u2014 specialty shops price $39.95\u2013$45; MSRP shown is base Pop price Amazon 59.99"
     },
@@ -594,10 +594,10 @@
       "listed": true,
       "unitCost": 20.0,
       "landedUnitCost": 20.0,
-      "retailPrice": 24.99,
+      "retailPrice": 32.99,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 20.0,
+      "marginAtRetailPct": 39.4,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     },
@@ -612,10 +612,10 @@
       "listed": true,
       "unitCost": 21.0,
       "landedUnitCost": 21.0,
-      "retailPrice": 23.99,
+      "retailPrice": 36.99,
       "proposedPrice": null,
       "priceStatus": "locked_custom",
-      "marginAtRetailPct": 12.5,
+      "marginAtRetailPct": 43.2,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "WARNING: Amazon tracker price $13.19 is below cost"
     },
@@ -630,10 +630,10 @@
       "listed": true,
       "unitCost": 5.2778,
       "landedUnitCost": 5.2778,
-      "retailPrice": 8.99,
+      "retailPrice": 15.99,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 41.3,
+      "marginAtRetailPct": 67.0,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Ordered as 9pc display @ $47.50; sell as singles"
     },
@@ -648,10 +648,10 @@
       "listed": true,
       "unitCost": 14.5,
       "landedUnitCost": 14.5,
-      "retailPrice": 19.99,
+      "retailPrice": 21.99,
       "proposedPrice": null,
       "priceStatus": "locked_msrp",
-      "marginAtRetailPct": 27.5,
+      "marginAtRetailPct": 34.1,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "BBCW freight still TBD \u2014 margin will drop slightly when freight lands."
     },
@@ -666,10 +666,10 @@
       "listed": true,
       "unitCost": 8.5,
       "landedUnitCost": 8.5,
-      "retailPrice": 12.99,
+      "retailPrice": 29.99,
       "proposedPrice": null,
       "priceStatus": "locked_custom",
-      "marginAtRetailPct": 34.6,
+      "marginAtRetailPct": 71.7,
       "status": "Awaiting payment \u2014 freight TBD",
       "notes": "Thin margin at MSRP"
     },
