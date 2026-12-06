@@ -64,6 +64,14 @@ const CATALOG = new Map([
   [41, { name: "Red Gundam (HG 1/144)", priceId: "price_1UfuJF15tKF3x40Sg1PIslyg", sku: "MC-MK-0002" }],
   [42, { name: "Aile Strike Gundam (RG 1/144)", priceId: "price_1UfuJH15tKF3x40S8ImTUlLr", sku: "MC-MK-0003" }],
   [43, { name: "Zaku Mariner (HG 1/144)", priceId: "price_1UheYX15tKF3x40SEQqd7V8R", sku: "MC-MK-0004" }],
+  [44, { name: "Deathstroke (DC Multiverse)", priceId: "price_1UjUM915tKF3x40SXNmjLKxB", sku: "MC-FIG-0028" }],
+  [45, { name: "Plastic Man (DC Multiverse)", priceId: "price_1UjUMC15tKF3x40SGNzvUrMW", sku: "MC-FIG-0029" }],
+  [46, { name: "Sinestro (DC Multiverse)", priceId: "price_1UjUME15tKF3x40Sk8NyF49q", sku: "MC-FIG-0030" }],
+  [47, { name: "Christmas Ornament Ea.", priceId: "price_1UjUMG15tKF3x40S5YTOX0zc", sku: "MC-ACC-0011" }],
+  [48, { name: "Christmas Ornament (LA) set", priceId: "price_1UjUMI15tKF3x40SrL5lAT8W", sku: "MC-ACC-0012" }],
+  [49, { name: "Christmas Ornament (DB) Set — 7 pc", priceId: "price_1UjUMK15tKF3x40SJqoEvoVL", sku: "MC-ACC-0013" }],
+  [50, { name: "Christmas Ornament (DB) Set — 12 pc", priceId: "price_1UjUMN15tKF3x40SHW7CdyrW", sku: "MC-ACC-0014" }],
+  [51, { name: "Magnets", priceId: "price_1UjUMP15tKF3x40SPYhIxsNL", sku: "MC-ACC-0010" }],
 ])
 
 const MAX_CART_LINES = 20

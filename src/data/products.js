@@ -37,6 +37,14 @@ import MegoMinixSasukeImage from "../assets/products/mego-minix-sasuke.webp"
 import HgRedGundamGquuuuuuxImage from "../assets/products/hg-red-gundam-gquuuuuux.jpg"
 import RgAileStrikeGundamImage from "../assets/products/rg-aile-strike-gundam.webp"
 import HgZakuMarinerImage from "../assets/products/hg-zaku-mariner.webp"
+import DcMultiverseDeathstrokeImage from "../assets/products/dc-multiverse-deathstroke.jpg"
+import DcMultiversePlasticManImage from "../assets/products/dc-multiverse-plastic-man.jpg"
+import DcMultiverseSinestroImage from "../assets/products/dc-multiverse-sinestro.jpg"
+import ChristmasOrnamentImage from "../assets/products/christmas-ornament.jpg"
+import ChristmasOrnamentLasSetImage from "../assets/products/christmas-ornament-las-set.jpg"
+import ChristmasOrnamentDbSetImage from "../assets/products/christmas-ornament-db-set.jpg"
+import ChristmasOrnamentDbSet12pcImage from "../assets/products/christmas-ornament-db-set-12pc.jpg"
+import MagnetsImage from "../assets/products/magnets.jpg"
 
 const products = [
   {
@@ -819,6 +827,159 @@ const products = [
     ],
     image: MegoMinixSasukeImage,
   },
+  {
+    id: 44,
+    slug: "dc-multiverse-deathstroke",
+    categoryId: "figures",
+    category: "Figures",
+    series: "DC Multiverse",
+    grade: "McFarlane Toys 7in Figure",
+    name: "Deathstroke (DC Multiverse)",
+    price: "$29.99",
+    stock: "In stock",
+    description:
+      "McFarlane Toys DC Multiverse Deathstroke action figure — highly detailed 7-inch scale with collector packaging. A sharp addition to any DC shelf.",
+    features: [
+      "McFarlane Toys DC Multiverse 7-inch scale figure",
+      "Highly detailed sculpt with accessories",
+      "Collector window packaging",
+    ],
+    image: DcMultiverseDeathstrokeImage,
+  },
+  {
+    id: 45,
+    slug: "dc-multiverse-plastic-man",
+    categoryId: "figures",
+    category: "Figures",
+    series: "DC Multiverse",
+    grade: "McFarlane Toys 7in Figure",
+    name: "Plastic Man (DC Multiverse)",
+    price: "$29.99",
+    stock: "In stock",
+    description:
+      "McFarlane Toys DC Multiverse Plastic Man action figure — highly detailed 7-inch scale with collector packaging. A sharp addition to any DC shelf.",
+    features: [
+      "McFarlane Toys DC Multiverse 7-inch scale figure",
+      "Highly detailed sculpt with accessories",
+      "Collector window packaging",
+    ],
+    image: DcMultiversePlasticManImage,
+  },
+  {
+    id: 46,
+    slug: "dc-multiverse-sinestro",
+    categoryId: "figures",
+    category: "Figures",
+    series: "DC Multiverse",
+    grade: "McFarlane Toys 7in Figure",
+    name: "Sinestro (DC Multiverse)",
+    price: "$29.99",
+    stock: "In stock",
+    description:
+      "McFarlane Toys DC Multiverse Sinestro action figure — highly detailed 7-inch scale with collector packaging. A sharp addition to any DC shelf.",
+    features: [
+      "McFarlane Toys DC Multiverse 7-inch scale figure",
+      "Highly detailed sculpt with accessories",
+      "Collector window packaging",
+    ],
+    image: DcMultiverseSinestroImage,
+  },
+  {
+    id: 47,
+    slug: "christmas-ornament",
+    categoryId: "accessories",
+    category: "Accessories",
+    series: "Christmas Ornaments",
+    grade: "Single Ornament",
+    name: "Christmas Ornament Ea.",
+    price: "$5.00",
+    stock: "In stock",
+    description:
+      "One anime Christmas ornament — assorted designs pulled from our ornament pile (Poké Ball snowflake pictured). Each one is a surprise pick from the assorted designs on hand.",
+    features: [
+      "Single ornament — design varies from the assorted pile",
+      "Ready to hang",
+      "Priced each",
+    ],
+    image: ChristmasOrnamentImage,
+  },
+  {
+    id: 48,
+    slug: "christmas-ornament-las-set",
+    categoryId: "accessories",
+    category: "Accessories",
+    series: "Christmas Ornaments",
+    grade: "Set of 4 Ornaments",
+    name: "Christmas Ornament (LA) set",
+    price: "$15.00",
+    stock: "In stock",
+    description:
+      "Set of four Avatar nation ornaments — Earth Kingdom, Fire Nation, Water Tribe, and Air Nomads emblems with gold caps, ready to hang.",
+    features: [
+      "Complete set of 4 nation emblem ornaments",
+      "Earth, Fire, Water, and Air designs",
+      "Ready to hang",
+    ],
+    image: ChristmasOrnamentLasSetImage,
+  },
+  {
+    id: 49,
+    slug: "christmas-ornament-db-set",
+    categoryId: "accessories",
+    category: "Accessories",
+    series: "Christmas Ornaments",
+    grade: "Set of 7 Ornaments",
+    name: "Christmas Ornament (DB) Set — 7 pc",
+    price: "$20.00",
+    stock: "In stock",
+    description:
+      "The complete set of seven Dragon Ball ornaments — the 1-star through 7-star balls, each with a festive topper (Santa hat, antlers, bows, scarf, and holly). Collect all seven and make a wish.",
+    features: [
+      "All 7 Dragon Balls — 1-star through 7-star",
+      "Each with a different festive topper",
+      "Gift-ready boxed set",
+    ],
+    image: ChristmasOrnamentDbSetImage,
+  },
+  {
+    id: 50,
+    slug: "christmas-ornament-db-set-12pc",
+    categoryId: "accessories",
+    category: "Accessories",
+    series: "Christmas Ornaments",
+    grade: "Set of 12 Ornaments",
+    name: "Christmas Ornament (DB) Set — 12 pc",
+    price: "$45.00",
+    stock: "In stock",
+    description:
+      "The full 12-piece Dragon Ball ornament set: all seven Dragon Balls plus five chibi Santa character ornaments — Piccolo, Vegeta, Goku, Master Roshi, and Krillin.",
+    features: [
+      "All 7 Dragon Balls plus 5 character ornaments",
+      "Piccolo, Vegeta, Goku, Roshi, and Krillin in Santa outfits",
+      "The complete collection in one set",
+    ],
+    image: ChristmasOrnamentDbSet12pcImage,
+  },
+  {
+    id: 51,
+    slug: "magnets",
+    categoryId: "accessories",
+    category: "Accessories",
+    series: "Demon Slayer",
+    grade: "Magnet",
+    name: "Magnets",
+    price: "$5.00",
+    stock: "In stock",
+    description:
+      "Anime character magnets with bold, colorful designs — Demon Slayer favorites including Mitsuri, Zenitsu, Muichiro, Gyomei, and Rengoku. Assorted characters; priced each.",
+    features: [
+      "Demon Slayer character designs",
+      "Assorted characters",
+      "Priced each",
+    ],
+    image: MagnetsImage,
+  },
+
 ]
 
 export default products

@@ -16,16 +16,44 @@ export default {
     "total": 2
   },
   "anime-heroes-one-piece-sabo": {
-    "available": 0,
+    "available": 2,
     "total": 2
   },
   "blokees-transformers-gv05": {
-    "available": 0,
+    "available": 6,
     "total": 9
   },
-  "dc-multiverse-hal-jordan-armor": {
+  "christmas-ornament": {
     "available": 0,
+    "total": 0
+  },
+  "christmas-ornament-db-set": {
+    "available": 3,
+    "total": 3
+  },
+  "christmas-ornament-db-set-12pc": {
+    "available": 3,
+    "total": 3
+  },
+  "christmas-ornament-las-set": {
+    "available": 0,
+    "total": 0
+  },
+  "dc-multiverse-deathstroke": {
+    "available": 2,
+    "total": 3
+  },
+  "dc-multiverse-hal-jordan-armor": {
+    "available": 2,
     "total": 2
+  },
+  "dc-multiverse-plastic-man": {
+    "available": 2,
+    "total": 2
+  },
+  "dc-multiverse-sinestro": {
+    "available": 1,
+    "total": 1
   },
   "hg-red-gundam-gquuuuuux": {
     "available": 2,
@@ -39,20 +67,24 @@ export default {
     "available": 1,
     "total": 1
   },
+  "magnets": {
+    "available": 18,
+    "total": 22
+  },
   "mcfarlane-avatar-zuko-7in": {
-    "available": 0,
+    "available": 1,
     "total": 1
   },
   "mcfarlane-demon-slayer-gyomei-5in": {
-    "available": 0,
+    "available": 2,
     "total": 2
   },
   "mego-minix-naruto": {
-    "available": 0,
+    "available": 1,
     "total": 1
   },
   "mego-minix-sasuke": {
-    "available": 0,
+    "available": 1,
     "total": 1
   },
   "pop-aot-connie-springer": {
@@ -68,7 +100,7 @@ export default {
     "total": 2
   },
   "pop-demon-slayer-muichiro-chase": {
-    "available": 0,
+    "available": 3,
     "total": 3
   },
   "pop-jjk-gojo": {
@@ -148,7 +180,7 @@ export default {
     "total": 2
   },
   "pop-pokemon-lucario": {
-    "available": 0,
+    "available": 6,
     "total": 6
   },
   "pop-premium-mha-deku": {
@@ -158,5 +190,5 @@ export default {
   "rg-aile-strike-gundam": {
     "available": 1,
     "total": 1
-  }
+  },
 }
