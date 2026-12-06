@@ -56,7 +56,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Cyborg (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Cyborg from DC Comics. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -76,7 +76,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Judge Doom (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Judge Doom from Who Framed Roger Rabbit. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -96,7 +96,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Smarty Weasel (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Smarty Weasel from Who Framed Roger Rabbit. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -116,7 +116,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Count Dooku (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Count Dooku from Star Wars. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -136,7 +136,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Jabba the Hutt (Enamel Pin)",
     price: "$17.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Jabba the Hutt from Star Wars. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -156,7 +156,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Lando Calrissian (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Lando Calrissian from Star Wars. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -176,7 +176,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Leia — Boushh Disguise (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Leia — Boushh Disguise from Star Wars. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -196,7 +196,7 @@ const products = [
     grade: "Funko Pop! Pin",
     name: "Raven (Enamel Pin)",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Large enamel Funko Pop! Pin of Raven from Teen Titans. Pin it to a bag, jacket, or display board — an easy, affordable way to rep your fandom.",
     features: [
@@ -216,7 +216,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Connie Springer",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Connie Springer from Attack on Titan, in collector window packaging. A shelf-ready pick for Attack on Titan fans building a collection without spending a fortune.",
     features: [
@@ -236,7 +236,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Ishida Uryu",
     price: "$12.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Ishida Uryu from Bleach, in collector window packaging. A shelf-ready pick for Bleach fans building a collection without spending a fortune.",
     features: [
@@ -256,7 +256,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Kon",
     price: "$12.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Kon from Bleach, in collector window packaging. A shelf-ready pick for Bleach fans building a collection without spending a fortune.",
     features: [
@@ -276,7 +276,7 @@ const products = [
     grade: "Ichibansho Figure",
     name: "Piccolo",
     price: "$65.00",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Piccolo from Dragon Ball Super: Super Hero as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -296,7 +296,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Jogo",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Jogo from Jujutsu Kaisen, in collector window packaging. A shelf-ready pick for Jujutsu Kaisen fans building a collection without spending a fortune.",
     features: [
@@ -316,7 +316,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Nobara Kugisaki",
     price: "$18.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Nobara Kugisaki from Jujutsu Kaisen, in collector window packaging. A shelf-ready pick for Jujutsu Kaisen fans building a collection without spending a fortune.",
     features: [
@@ -336,7 +336,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Sukuna (Kimono)",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Sukuna (Kimono) from Jujutsu Kaisen, in collector window packaging. A shelf-ready pick for Jujutsu Kaisen fans building a collection without spending a fortune.",
     features: [
@@ -356,7 +356,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Satoru Gojo",
     price: "$18.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Satoru Gojo from Jujutsu Kaisen, in collector window packaging. A shelf-ready pick for Jujutsu Kaisen fans building a collection without spending a fortune.",
     features: [
@@ -376,7 +376,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Holiday Deadpool",
     price: "$21.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Holiday Deadpool from Marvel, in collector window packaging. A shelf-ready pick for Marvel fans building a collection without spending a fortune.",
     features: [
@@ -396,7 +396,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Holiday She-Hulk (Elf)",
     price: "$12.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Holiday She-Hulk (Elf) from Marvel, in collector window packaging. A shelf-ready pick for Marvel fans building a collection without spending a fortune.",
     features: [
@@ -416,7 +416,7 @@ const products = [
     grade: "Anime Heroes Figure",
     name: "All Might",
     price: "$29.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "All Might from My Hero Academia as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -436,7 +436,7 @@ const products = [
     grade: "Funko Pop! Premium",
     name: "Deku — One for All Quirk",
     price: "$24.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Deku from My Hero Academia, in collector window packaging. A shelf-ready pick for My Hero Academia fans building a collection without spending a fortune.",
     features: [
@@ -456,7 +456,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Todoroki (Full Power)",
     price: "$19.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Todoroki (Full Power) from My Hero Academia, in collector window packaging. A shelf-ready pick for My Hero Academia fans building a collection without spending a fortune.",
     features: [
@@ -476,7 +476,7 @@ const products = [
     grade: "ABYstyle SFC Figure",
     name: "Ace",
     price: "$34.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Ace from One Piece as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -496,7 +496,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Armored Luffy (Exclusive)",
     price: "$19.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Armored Luffy (Exclusive) from One Piece, in collector window packaging. A shelf-ready pick for One Piece fans building a collection without spending a fortune.",
     features: [
@@ -516,7 +516,7 @@ const products = [
     grade: "Funko Pop!",
     name: "East Blue Sanji",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of East Blue Sanji from One Piece, in collector window packaging. A shelf-ready pick for One Piece fans building a collection without spending a fortune.",
     features: [
@@ -536,7 +536,7 @@ const products = [
     grade: "Funko Pop!",
     name: "East Blue Zoro",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of East Blue Zoro from One Piece, in collector window packaging. A shelf-ready pick for One Piece fans building a collection without spending a fortune.",
     features: [
@@ -556,7 +556,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Chopper (Egghead)",
     price: "$24.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Chopper (Egghead) from One Piece, in collector window packaging. A shelf-ready pick for One Piece fans building a collection without spending a fortune.",
     features: [
@@ -576,7 +576,7 @@ const products = [
     grade: "Playing Cards",
     name: "Naruto Playing Cards Deck",
     price: "$14.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "A full playing card deck with Naruto artwork throughout. Play with it, or keep it sealed as a collectible — either way it earns its shelf space.",
     features: [
@@ -597,7 +597,7 @@ const products = [
     grade: "Funko Pop!",
     name: "Lucario",
     price: "$25.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Lucario from Pokemon, in collector window packaging. A shelf-ready pick for Pokemon fans building a collection without spending a fortune. Sold individually.",
     features: [
@@ -617,7 +617,7 @@ const products = [
     grade: "Funko Pop! Chase",
     name: "Muichiro Tokito — Chase Variant",
     price: "$59.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Funko Pop! vinyl figure of Muichiro Tokito from Demon Slayer, in collector window packaging. A shelf-ready pick for Demon Slayer fans building a collection without spending a fortune. This is the guaranteed Chase variant, with the battle-damage deco that makes the Chase the one collectors hunt for.",
     features: [
@@ -637,7 +637,7 @@ const products = [
     grade: "DC Multiverse 7in Figure",
     name: "Hal Jordan (Armor Suit)",
     price: "$32.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Hal Jordan from DC Multiverse as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -657,7 +657,7 @@ const products = [
     grade: "Anime Heroes Figure",
     name: "Sabo",
     price: "$36.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Sabo from One Piece as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -677,7 +677,7 @@ const products = [
     grade: "Blokees Blind Box",
     name: "Transformers Galaxy Version 05 — Single Blind Box",
     price: "$6.00",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "One sealed Blokees Transformers Galaxy Version 05 blind box with a buildable mini figure inside — which character you get is a surprise until you open it. Sold individually.",
     features: [
@@ -697,7 +697,7 @@ const products = [
     grade: "HG Model Kit",
     name: "Red Gundam (HG 1/144)",
     price: "$31.00",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "The Red Gundam from Mobile Suit Gundam GQuuuuuuX as a 1/144 High Grade snap-fit kit — no glue or paint needed. A striking centerpiece build from the newest Gundam series.",
     features: [
@@ -717,7 +717,7 @@ const products = [
     grade: "RG Model Kit",
     name: "Aile Strike Gundam (RG 1/144)",
     price: "$35.00",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "The GAT-X105+AQM/E-X01 Aile Strike Gundam from Mobile Suit Gundam SEED as a 1/144 Real Grade kit — inner-frame engineering and sharp detail in a compact build.",
     features: [
@@ -737,7 +737,7 @@ const products = [
     grade: "HG Model Kit",
     name: "Zaku Mariner (HG 1/144)",
     price: "$23.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "The RMS-192M Zaku Mariner from Mobile Suit Gundam ZZ as a 1/144 High Grade snap-fit kit — the amphibious Zaku variant, and an easy build for new Gunpla fans.",
     features: [
@@ -757,7 +757,7 @@ const products = [
     grade: "McFarlane Figure",
     name: "Prince Zuko (7 in)",
     price: "$21.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Prince Zuko from Avatar: The Last Airbender as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -777,7 +777,7 @@ const products = [
     grade: "McFarlane Figure",
     name: "Gyomei (5 in)",
     price: "$29.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Gyomei from Demon Slayer as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -797,7 +797,7 @@ const products = [
     grade: "Mego Minix Figure",
     name: "Naruto",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Naruto from Naruto as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
@@ -817,7 +817,7 @@ const products = [
     grade: "Mego Minix Figure",
     name: "Sasuke",
     price: "$16.99",
-    stock: "Arriving for Dec 5",
+    stock: "In stock",
     description:
       "Sasuke from Naruto as a display-ready figure in collector packaging. Built for the shelf, priced for real collectors.",
     features: [
