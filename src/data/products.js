@@ -62,7 +62,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinDcCyborgImage,
   },
@@ -82,7 +81,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinJudgeDoomImage,
   },
@@ -102,7 +100,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinSmartyWeaselImage,
   },
@@ -122,7 +119,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinCountDookuImage,
   },
@@ -142,7 +138,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinJabbaTheHuttImage,
   },
@@ -162,7 +157,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinLandoCalrissianImage,
   },
@@ -182,7 +176,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinLeiaBoushhImage,
   },
@@ -202,7 +195,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! Pin",
       "Large enamel design with pin backing",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPinRavenImage,
   },
@@ -222,7 +214,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopAotConnieSpringerImage,
   },
@@ -242,7 +233,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopBleachIshidaUryuImage,
   },
@@ -262,7 +252,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopBleachKonImage,
   },
@@ -282,7 +271,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: IchibanshoPiccoloImage,
   },
@@ -302,7 +290,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopJjkJogoImage,
   },
@@ -322,7 +309,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopJjkNobaraImage,
   },
@@ -342,7 +328,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopJjkSukunaKimonoImage,
   },
@@ -362,7 +347,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopJjkGojoImage,
   },
@@ -382,7 +366,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopMarvelHolidayDeadpoolImage,
   },
@@ -402,7 +385,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopMarvelHolidaySheHulkElfImage,
   },
@@ -422,7 +404,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: AnimeHeroesAllMightImage,
   },
@@ -442,7 +423,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPremiumMhaDekuImage,
   },
@@ -462,7 +442,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopMhaTodorokiFullPowerImage,
   },
@@ -482,7 +461,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: AbystyleSfcOnePieceAceImage,
   },
@@ -502,7 +480,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopOnePieceArmoredLuffyImage,
   },
@@ -522,7 +499,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopOnePieceEastBlueSanjiImage,
   },
@@ -542,7 +518,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopOnePieceEastBlueZoroImage,
   },
@@ -562,7 +537,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopOnePieceChopperEggheadImage,
   },
@@ -582,7 +556,6 @@ const products = [
     features: [
       "Officially licensed ABYstyle deck",
       "Full 52-card playable deck",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: AbystyleNarutoPlayingCardsImage,
   },
@@ -603,7 +576,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopPokemonLucarioImage,
   },
@@ -623,7 +595,6 @@ const products = [
     features: [
       "Officially licensed Funko Pop! vinyl figure",
       "Collector window display packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: PopDemonSlayerMuichiroChaseImage,
   },
@@ -643,7 +614,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: DcMultiverseHalJordanArmorImage,
   },
@@ -663,7 +633,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: AnimeHeroesOnePieceSaboImage,
   },
@@ -683,7 +652,6 @@ const products = [
     features: [
       "Sealed blind box — character is a surprise",
       "Buildable mini figure inside",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: BlokeesTransformersGv05Image,
   },
@@ -703,7 +671,6 @@ const products = [
     features: [
       "Snap-fit build — no glue required",
       "1/144 scale High Grade kit",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: HgRedGundamGquuuuuuxImage,
   },
@@ -723,7 +690,6 @@ const products = [
     features: [
       "Real Grade inner frame detail",
       "1/144 scale",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: RgAileStrikeGundamImage,
   },
@@ -743,7 +709,6 @@ const products = [
     features: [
       "Snap-fit build — no glue required",
       "1/144 scale High Grade kit",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: HgZakuMarinerImage,
   },
@@ -763,7 +728,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: McfarlaneAvatarZuko7InImage,
   },
@@ -783,7 +747,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: McfarlaneDemonSlayerGyomei5InImage,
   },
@@ -803,7 +766,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: MegoMinixNarutoImage,
   },
@@ -823,7 +785,6 @@ const products = [
     features: [
       "Officially licensed figure",
       "Collector packaging",
-      "Available first at the Hometown Christmas Market — Dec 5, Cleveland Civic Center",
     ],
     image: MegoMinixSasukeImage,
   },

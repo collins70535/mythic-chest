@@ -27,8 +27,7 @@ export default function FeaturedSection() {
               Newest arrivals
             </h2>
             <p className="mt-3 max-w-2xl leading-7 text-zinc-400">
-              The latest additions to the chest — real stock at real prices,
-              arriving for Dec 5.
+              The latest additions to the chest — real stock at real prices.
             </p>
           </div>
           <Link
