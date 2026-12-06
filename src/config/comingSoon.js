@@ -1,5 +1,5 @@
 // Flip to false when Mythic Chest is ready to take live Stripe orders.
-export const COMING_SOON = true
+export const COMING_SOON = false
 
 // Facebook / Instagram shop bridge (/shop-checkout). Independent of
 // COMING_SOON: when true, the bridge page is reachable and hands buyers
