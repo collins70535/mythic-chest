@@ -7,8 +7,10 @@ export default function CheckoutPage() {
   const { cartTotal, items } = useCart()
   const [checkoutError, setCheckoutError] = useState("")
   const [isRedirecting, setIsRedirecting] = useState(false)
+  const [fulfillment, setFulfillment] = useState("shipping")
 
-  const shippingEstimate = items.length > 0 ? 12 : 0
+  const isMeetup = fulfillment === "meetup"
+  const shippingEstimate = isMeetup ? 0 : items.length > 0 ? 12 : 0
   const orderTotal = cartTotal + shippingEstimate
 
   async function startCheckout() {
@@ -26,6 +28,7 @@ export default function CheckoutPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           items: items.map(({ id, quantity }) => ({ id, quantity })),
+          fulfillment,
         }),
       })
       const result = await response.json()
@@ -68,20 +71,77 @@ export default function CheckoutPage() {
       ) : (
         <div className="grid gap-8 lg:grid-cols-[1fr_380px]">
           <section className="grid gap-6">
+            <div className="rounded-2xl border border-white/10 bg-white/5 p-6 md:p-8">
+              <p className="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-blue-300">
+                Delivery method
+              </p>
+              <div className="grid gap-3">
+                <label
+                  className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 transition ${
+                    !isMeetup
+                      ? "border-blue-400/60 bg-blue-500/10"
+                      : "border-white/10 bg-black/20 hover:border-white/25"
+                  }`}
+                >
+                  <input
+                    type="radio"
+                    name="fulfillment"
+                    value="shipping"
+                    checked={!isMeetup}
+                    onChange={() => setFulfillment("shipping")}
+                    className="mt-1"
+                  />
+                  <span>
+                    <span className="block font-semibold">Ship my order</span>
+                    <span className="mt-1 block text-sm leading-6 text-zinc-400">
+                      Flat $12.00 US shipping — address collected during secure
+                      checkout.
+                    </span>
+                  </span>
+                </label>
+                <label
+                  className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 transition ${
+                    isMeetup
+                      ? "border-blue-400/60 bg-blue-500/10"
+                      : "border-white/10 bg-black/20 hover:border-white/25"
+                  }`}
+                >
+                  <input
+                    type="radio"
+                    name="fulfillment"
+                    value="meetup"
+                    checked={isMeetup}
+                    onChange={() => setFulfillment("meetup")}
+                    className="mt-1"
+                  />
+                  <span>
+                    <span className="block font-semibold">
+                      Local Meetup — Downtown Cleveland{" "}
+                      <span className="text-emerald-300">FREE</span>
+                    </span>
+                    <span className="mt-1 block text-sm leading-6 text-zinc-400">
+                      Pay online now, then we&apos;ll contact you to arrange a
+                      meetup time in downtown Cleveland, TX. No shipping
+                      charge.
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
             <div className="rounded-2xl border border-blue-400/30 bg-blue-500/10 p-6 md:p-8">
               <p className="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-blue-300">
                 Powered by Stripe
               </p>
               <h2 className="mb-4 text-3xl font-black">Secure hosted checkout</h2>
               <p className="max-w-2xl leading-7 text-zinc-300">
-                Continue to Stripe to enter your email, shipping address, and
-                payment details. Mythic Chest never stores your card number.
-                Available payment methods, including eligible wallets, are shown
-                securely by Stripe.
+                {isMeetup
+                  ? "Continue to Stripe to enter your email and payment details — no shipping address is needed for local meetup. After payment, we'll contact you to arrange your downtown Cleveland meetup."
+                  : "Continue to Stripe to enter your email, shipping address, and payment details. Mythic Chest never stores your card number. Available payment methods, including eligible wallets, are shown securely by Stripe."}
               </p>
               <div className="mt-6 grid gap-3 text-sm text-zinc-400 sm:grid-cols-3">
                 <p className="rounded-xl border border-white/10 bg-black/20 p-4">Encrypted payment</p>
-                <p className="rounded-xl border border-white/10 bg-black/20 p-4">US shipping collected</p>
+                <p className="rounded-xl border border-white/10 bg-black/20 p-4">{isMeetup ? "Downtown Cleveland meetup" : "US shipping collected"}</p>
                 <p className="rounded-xl border border-white/10 bg-black/20 p-4">Stripe payment confirmation</p>
               </div>
             </div>
@@ -116,8 +176,8 @@ export default function CheckoutPage() {
                 <span>${cartTotal.toFixed(2)}</span>
               </div>
               <div className="flex justify-between text-zinc-400">
-                <span>Shipping estimate</span>
-                <span>${shippingEstimate.toFixed(2)}</span>
+                <span>{isMeetup ? "Local meetup (Downtown Cleveland)" : "Shipping estimate"}</span>
+                <span>{isMeetup ? "Free" : `$${shippingEstimate.toFixed(2)}`}</span>
               </div>
               <div className="flex justify-between text-lg font-bold">
                 <span>Estimated total</span>

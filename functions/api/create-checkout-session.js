@@ -77,6 +77,9 @@ const CATALOG = new Map([
 const MAX_CART_LINES = 20
 const MAX_QUANTITY = 10
 const SHIPPING_AMOUNT = 1200
+// Fixed Cleveland, TX sales tax rate for local-meetup orders (8.25%,
+// matches the in-person booth rate). Created in the Stripe Dashboard.
+const MEETUP_TAX_RATE_ID = "txr_1UjWii15tKF3x40SXVQPCWti"
 
 const OMS_ACTOR = "storefront-checkout"
 // Stripe Checkout Sessions must expire at least 30 minutes and at most
@@ -277,7 +280,7 @@ export function stripeExpirySeconds(expiresAt) {
   return Math.min(expirySeconds, latest)
 }
 
-export function buildStripeParams(items, siteUrl, automaticTax, inventory = null) {
+export function buildStripeParams(items, siteUrl, automaticTax, inventory = null, fulfillment = "shipping") {
   const params = new URLSearchParams()
 
   params.set("mode", "payment")
@@ -288,12 +291,30 @@ export function buildStripeParams(items, siteUrl, automaticTax, inventory = null
   params.set("customer_creation", "always")
   params.set("phone_number_collection[enabled]", "true")
   params.set("allow_promotion_codes", "true")
+  const isMeetup = fulfillment === "meetup"
+
+  if (isMeetup) {
+    // Local meetup: no shipping address collected, no shipping charge.
+    // Tax is the fixed Cleveland, TX rate (8.25% — same as the booth)
+    // applied per line below; Stripe automatic tax needs a destination
+    // address, which a pickup order never provides.
+    params.set("automatic_tax[enabled]", "false")
+  } else {
   params.set("shipping_address_collection[allowed_countries][0]", "US")
   params.set("shipping_options[0][shipping_rate_data][type]", "fixed_amount")
   params.set("shipping_options[0][shipping_rate_data][fixed_amount][amount]", String(SHIPPING_AMOUNT))
   params.set("shipping_options[0][shipping_rate_data][fixed_amount][currency]", "usd")
   params.set("shipping_options[0][shipping_rate_data][display_name]", "Standard shipping")
-  params.set("automatic_tax[enabled]", automaticTax === "true" ? "true" : "false")
+    params.set("automatic_tax[enabled]", automaticTax === "true" ? "true" : "false")
+  }
+
+  // The OMS order record derives fulfillment_type from this metadata —
+  // LOCAL_PICKUP orders get the pickup status flow (PAID → PICKING →
+  // READY_FOR_PICKUP → COMPLETED). Set on every order so meetup and
+  // shipped orders are distinguishable at a glance.
+  params.set("metadata[fulfillment_type]", isMeetup ? "LOCAL_PICKUP" : "DELIVERY")
+  params.set("metadata[fulfillment]", isMeetup ? "Local Pickup" : "Delivery")
+  params.set("payment_intent_data[metadata][fulfillment_type]", isMeetup ? "LOCAL_PICKUP" : "DELIVERY")
   params.set("metadata[cart]", items.map(({ id, quantity }) => `${id}:${quantity}`).join(","))
 
   if (inventory) {
@@ -322,6 +343,10 @@ export function buildStripeParams(items, siteUrl, automaticTax, inventory = null
   items.forEach((item, index) => {
     params.set(`line_items[${index}][price]`, item.priceId)
     params.set(`line_items[${index}][quantity]`, String(item.quantity))
+
+    if (isMeetup) {
+      params.set(`line_items[${index}][tax_rates][0]`, MEETUP_TAX_RATE_ID)
+    }
   })
 
   return params
@@ -351,6 +376,7 @@ export async function onRequest({ request, env }) {
   try {
     const body = await getBody(request)
     const items = getValidatedItems(body.items)
+    const fulfillment = body?.fulfillment === "meetup" ? "meetup" : "shipping"
     const siteUrl = getSiteUrl(request, env)
 
     // OMS inventory integration: reserve stock before Stripe sees the cart.
@@ -407,7 +433,7 @@ export async function onRequest({ request, env }) {
       stripeResponse = await fetch("https://api.stripe.com/v1/checkout/sessions", {
         method: "POST",
         headers: stripeHeaders,
-        body: buildStripeParams(items, siteUrl, env.STRIPE_AUTOMATIC_TAX, inventory),
+        body: buildStripeParams(items, siteUrl, env.STRIPE_AUTOMATIC_TAX, inventory, fulfillment),
       })
       session = await stripeResponse.json()
     } catch (error) {

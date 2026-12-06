@@ -53,6 +53,7 @@ export async function onRequest({ request, env }) {
       {
         status: session.status,
         paymentStatus: session.payment_status,
+        fulfillmentType: session.metadata?.fulfillment_type ?? null,
       },
       { status: 200 },
     )

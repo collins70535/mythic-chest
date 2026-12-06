@@ -49,6 +49,7 @@ export default async function handler(request, response) {
     return sendJson(response, 200, {
       status: session.status,
       paymentStatus: session.payment_status,
+      fulfillmentType: session.metadata?.fulfillment_type ?? null,
     })
   } catch (error) {
     if (error.message !== "Invalid Checkout Session ID") {

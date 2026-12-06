@@ -5,6 +5,7 @@ import { useCart } from "../context/useCart"
 export default function CheckoutSuccessPage() {
   const { clearCart } = useCart()
   const [sessionId] = useState(() => new URLSearchParams(window.location.search).get("session_id"))
+  const [fulfillmentType, setFulfillmentType] = useState(null)
   const [confirmation, setConfirmation] = useState(() =>
     sessionId
       ? { status: "loading", message: "" }
@@ -28,6 +29,8 @@ export default function CheckoutSuccessPage() {
         if (!response.ok) {
           throw new Error(result.error || "Payment status could not be confirmed.")
         }
+
+        setFulfillmentType(result.fulfillmentType ?? null)
 
         if (result.paymentStatus === "paid") {
           clearCart()
@@ -78,7 +81,9 @@ export default function CheckoutSuccessPage() {
           {confirmation.status === "loading" &&
             "Please wait while Mythic Chest confirms your payment with Stripe."}
           {isPaid &&
-            "Your payment was confirmed. Mythic Chest will use the shipping details from your secure checkout to prepare your order."}
+            (fulfillmentType === "LOCAL_PICKUP"
+              ? "Your payment was confirmed, and your order is set for Local Meetup in Downtown Cleveland — no shipping charge. We'll contact you by email or text to arrange a meetup time. Payment is already collected; just bring this confirmation with you. All sales are final."
+              : "Your payment was confirmed. Mythic Chest will use the shipping details from your secure checkout to prepare your order.")}
           {(confirmation.status === "processing" || confirmation.status === "error") &&
             confirmation.message}
         </p>
