@@ -21,7 +21,7 @@ function Spotlight() {
           <p className="flex flex-wrap items-center justify-center gap-3">
             <span className="text-xl font-extrabold text-amber-300">$29.99</span>
             <span className="rounded-full border border-amber-300/40 bg-amber-300/10 px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-amber-200">
-              Arriving Dec 5
+              In Stock
             </span>
           </p>
         </div>
