@@ -120,7 +120,7 @@ export default {
     "total": 2
   },
   "pop-marvel-holiday-deadpool": {
-    "available": 2,
+    "available": 1,
     "total": 2
   },
   "pop-marvel-holiday-she-hulk-elf": {
@@ -190,5 +190,5 @@ export default {
   "rg-aile-strike-gundam": {
     "available": 1,
     "total": 1
-  },
+  }
 }
