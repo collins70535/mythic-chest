@@ -14,11 +14,6 @@ const navLinks = [
     match: (path) => path === category.href,
   })),
   {
-    label: "Apparel",
-    href: "/custom-apparel",
-    match: (path) => path.startsWith("/custom"),
-  },
-  {
     label: "About Us",
     href: "/about",
     match: (path) => path === "/about",

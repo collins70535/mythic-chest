@@ -61,11 +61,11 @@ function AppContent() {
               element={SHOP_CHECKOUT_ENABLED ? <MetaCheckoutPage /> : <Navigate to="/" replace />}
             />
             <Route path="/collections/:categoryId" element={<CollectionPage />} />
-            <Route path="/custom-apparel" element={<CustomApparelPage />} />
-            <Route path="/custom/:garmentSlug" element={<GarmentDesignerPage />} />
+            <Route path="/custom-apparel" element={<Navigate to="/" replace />} />
+            <Route path="/custom/:garmentSlug" element={<Navigate to="/" replace />} />
             <Route
               path="/custom-tee"
-              element={<Navigate to="/custom-apparel" replace />}
+              element={<Navigate to="/" replace />}
             />
             <Route path="/product/:slug" element={<ProductPage />} />
           </Routes>
