@@ -9,8 +9,8 @@ export default function CustomApparelPage() {
         Design Your Own Apparel
       </h1>
       <p className="mt-3 max-w-2xl text-white/70">
-        Preview garments, artwork placement, colors, and sizes for a future
-        custom order. Ordering is not open during the launch preview.
+        Choose a garment, place your artwork, and pick colors and sizes
+        for your custom order.
       </p>
       <div className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/70">
         <span className="text-blue-400">&#10003;</span> DTF printing

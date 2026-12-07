@@ -12,8 +12,8 @@ const items = [
     ),
   },
   {
-    title: "Launch Preview",
-    text: "Browse now; ordering opens later",
+    title: "Now Open",
+    text: "Order online — shipping or free local meetup",
     icon: (
       <>
         <path d="M4 5.5h16v13H4z" />
